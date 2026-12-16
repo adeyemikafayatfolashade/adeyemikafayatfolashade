@@ -4,7 +4,7 @@ Financial & Data Analyst | Full-Cycle Corporate Accounting & Financial Operation
 
 I bridge the gap between corporate finance, ERP operations (SAP & Azaalea), and modern data analytics. With an HND in Accountancy, 3+ years of corporate accounting and financial operations experience across manufacturing (Geepee Industries) and Oil & Gas (Nigerian Agip Oil Company), technical training in Linux & DevOps (INGRYD Academy & HNG Tech), and an MBA in AI and Data Analytics at Miva Open University, I specialize in turning complex financial and operational datasets into automated workflows, predictive forecasts, and executive dashboards.
 
-🛠️ Core Technical & Financial Stack
+Core Technical & Financial Stack
 
 • Business Intelligence & Visualization: Looker Studio, Power BI, Tableau, Advanced Excel (3-Statement Modeling, Power Query, Solver, Analysis ToolPak)
 
@@ -16,7 +16,7 @@ I bridge the gap between corporate finance, ERP operations (SAP & Azaalea), and 
 
 • Finance & Operations Domain: FP&A, Ratio & Variance Analysis, Cash Flow Forecasting, Multi-Currency Intercompany Reconciliations, Procure-to-Pay (P2P), Order-to-Cash (O2C), Audit Readiness
 
-📊 Featured Analytics, BI & Financial Modeling Projects
+Featured Analytics, BI & Financial Modeling Projects
 
 * Nigeria FMCG Commercial, Margin & Working Capital Analytics:
   
@@ -43,11 +43,11 @@ I bridge the gap between corporate finance, ERP operations (SAP & Azaalea), and 
   
 	• Designed and built an automated bookkeeping workbook featuring AI-assisted income/expense categorization, reconciliation checks, and real-time P&L and cash-flow reporting.
 
-Current MBA Research:
+* Current MBA Research:
 
 • Thesis: Artificial Intelligence and Process Innovation in Selected Financial Institutions in Lagos State, Nigeria, investigating how AI-driven automation reduces transaction friction, error rates, and operational bottlenecks in high-volume financial workflows.
 
-Let's Connect
+* Let's Connect
 
 I am open to Finance Analyst, FP&A Analyst, Business Intelligence (BI) Analyst, and Operations Data Analyst roles—particularly within Oil & Gas, FMCG, Manufacturing, and enterprise finance teams.
 
